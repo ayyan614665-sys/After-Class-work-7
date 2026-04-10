@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Top Students - Beaconhouse</title>
+    <style>
+        body { 
+            margin: 0; 
+            font-family: Arial, sans-serif; 
+            background-color: #f4f4f4; 
+            padding-bottom: 60px; 
+        }
+        .nav { 
+            background-color: darkslategray; 
+            overflow: hidden; 
+        }
+        .nav a { 
+            float: left; 
+            color: white; 
+            padding: 15px 17px; 
+            text-decoration: none; 
+        }
+        .nav a:hover { 
+            background-color: bisque; 
+            color: darkslategray; 
+        }
+        
+        .slideshow-box { 
+            max-width: 800px; 
+            margin: 20px auto; 
+            border: 5px solid white; 
+            height: 300px; 
+            overflow: hidden; 
+        }
+        .a { 
+            display: none; 
+            width: 100%; 
+            height: 300px; 
+            object-fit: cover; 
+        }
+
+        .container { 
+            display: flex; 
+            flex-wrap: wrap; 
+            justify-content: center; 
+            padding: 10px; 
+        }
+        .card { 
+            background: white; 
+            width: 220px; 
+            margin: 15px; 
+            border-radius: 10px; 
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1); 
+            text-align: center; 
+        }
+        .card img { 
+            width: 100%; 
+            height: 180px; 
+            object-fit: cover; 
+        }
+        
+        .footer { 
+            position: fixed; 
+            left: 0; 
+            bottom: 0; 
+            width: 100%; 
+            background-color: black;
+            color: white; 
+            text-align: center; 
+        }
+    </style>
+</head>
+<body>
+
+    <div class="nav">
+        <a href="Home.html">Home</a>
+        <a href="Locations.html">Locations</a>
+        <a href="top students.html">Top Students</a>
+        <a href="Memories.html">Memories</a>
+        <a href="Staff.html">Staff</a>
+    </div>
+
+    <div class="slideshow-box">
+        <img class="a" src="images (38).jpg">
+        <img class="a" src="images (39).jpg">
+        <img class="a" src="images (40).jpg">
+    </div>
+
+    <h1 style="text-align: center; color: navy;">Our Top Achievers</h1>
+
+    <div class="container">
+        <div class="card">
+            <img src="download (93).jpg">
+            <div style="padding: 10px;">
+                <h3>Haroon Tariq</h3>
+                <p>87 A grades across O Levels, A Levels, and IGCSEs.</p>
+            </div>
+        </div>
+        <div class="card">
+            <img src="download (92).jpg">
+            <div style="padding: 10px;">
+                <h3>Syed Zohaib Asad</h3>
+                <p>28 A and A grades* in a single O Level session in 2011.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer"><p>&copy; All rights reserved by Ayyan</p></div>
+
+    <script>
+        var index = 0;
+        carousel();
+
+        function carousel() {
+            var i;
+            var x = document.getElementsByClassName("a");
+            
+            for (i = 0; i < x.length; i++) {
+                x[i].style.display = "none";
+            }
+
+            index++;
+            if (index > x.length) { index = 1; }
+
+            if (x.length > 0) {
+                x[index-1].style.display = "block";
+                setTimeout(carousel, 2000); 
+            }
+        }
+    </script>
+</body>
+</html>
